@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mundusgate-ai-tools-review.netlify.app/sitemap.xml
